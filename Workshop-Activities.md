@@ -36,13 +36,13 @@ Think about when the writer admits a success or failure, their evidence that it 
 Share what you identified in your excerpt with your group in a brief discussion.
 
 ## Reflecting on Experiences
-Go back to your [list of experiences so far](). Choose one of them and either plan or have a go at writing a reflective paragraph on that experience; remember to evidence successes and failures and then explain your reaction to that, including how it shapes your teaching now.
+Go back to your [list of experiences so far](https://github.com/BES-TL-SIG/EAB2017/wiki/Workshop-Activities#understanding-your-experience-so-far). Choose one of them and either plan or have a go at writing a reflective paragraph on that experience; remember to evidence successes and failures and then explain your reaction to that, including how it shapes your teaching now.
 
 Once you have had a go at writing your paragraph, **share it with a partner**.
 Read each other's reflective paragraphs and chat about how easy t was to label the success/failure, evidence, and reaction.
 
 # Identifying Experience Gaps
-Have another look at your [list of experiences so far](). We've seen some of the diversity of experiences which can evidence skills and values.
+Have another look at your [list of experiences so far](https://github.com/BES-TL-SIG/EAB2017/wiki/Workshop-Activities#understanding-your-experience-so-far). We've seen some of the diversity of experiences which can evidence skills and values.
 Identify what you think are any **obvious gaps** and think about **how and where you might fill them**. Talk with a partner or in your group about this.
 
 Here are some guiding questions to help:
