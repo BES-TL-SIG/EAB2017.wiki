@@ -55,5 +55,25 @@ We're now going to talk a little bit across the class on **novel ideas and place
 (Notes from that discussion will be made available [here]() after the workshop)
 
 # Education Literature
+You may have noticed in the [reflective writing excerpts]() that there is pedagogical research and literature which we should refer to when designing teaching and reflecting on how to improve.
+
+We're all researchers to reading literature shouldn't be too new - here you should choose one a few ([1]() [2]() [3]() ) pedagogy papers to look over as a group.
+Like any other paper, pull out the main points of the results and discussion to chat about.
+
+Once you think you understand the main points of the paper, look over your teaching experience so far.
+**Are there any activities you have done (or plan on doing) which could be informed by this paper? If so, how?**
+
+## Recommended reading list
+I've provided [here]() some example pieces of education literature that I personally have found helpful as an ECR ecologist when teaching - just to get you started! 
 
 # Wider Context and Regional Initiatives
+It is important to recognise how teaching is shaping our employment landscape, and how regional political initiatives have a role in that. In the workshop we very briefly highlighted two of those:
+* The UK's **Teaching Excellence Framework (TEF)**
+* The EU's **Responsible Research and Innovation**
+
+The slides from that presentation are available [here](). We're leaving it up to you to research what these things mean for your teaching.
+
+# Question Panel
+We finished the workshop with a quick panel to answer questions.
+
+Notes on those question and answers will made available after the workshop [here]().
