@@ -2,7 +2,7 @@
 
 I've provided two recent job advertisement for lectureships in ecology (one from a UK research-intensive university, another from a UK teaching-intensive university).
 
-Pick one of the applications: [1]() [2]()
+Pick one of the advertisement: [1](https://github.com/BES-TL-SIG/EAB2017/raw/master/USW%20Ecology%20Lecturer%20Excerpt.pdf) [2](https://github.com/BES-TL-SIG/EAB2017/raw/master/UoE%20CEC%20Education%20Lecturer%20Excerpt.pdf)
 
 Look over the required experience and desired personal profile in these applications.
 Highlight where you think:
