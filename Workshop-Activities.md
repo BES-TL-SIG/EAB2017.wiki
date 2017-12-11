@@ -71,7 +71,7 @@ It is important to recognise how teaching is shaping our employment landscape, a
 * The UK's **Teaching Excellence Framework (TEF)**
 * The EU's **Responsible Research and Innovation**
 
-The slides from that presentation are available [here](). We're leaving it up to you to research what these things mean for your teaching.
+The slides from that presentation are available [here](https://github.com/BES-TL-SIG/EAB2017/blob/master/Regional%20Initiatives.pdf). We're leaving it up to you to research what these things mean for your teaching.
 
 # Question Panel
 We finished the workshop with a quick panel to answer questions.
