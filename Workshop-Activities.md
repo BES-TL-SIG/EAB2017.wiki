@@ -27,6 +27,8 @@ The ones gathered in the workshop will be made available [here]().
 ## Reflective Excerpt Analysis
 I've provided eight reflective writing excerpts from two real applications which were used for UK Higher Education Authority Accreditation by two University of Exeter ecologists.
 
+Excerpt [1]() [2]() [3]() [4]() [5]() [6]() [7]() [8]()
+
 Choose one of them to read through (in your group, try and choose a different one for each person).
 Identify and label **Successes**, **Failures**, **Evidence**, and **Reaction**.
 Think about when the writer admits a success or failure, their evidence that it was a success or failure, and how they did or will react to that success or failure.
@@ -40,6 +42,17 @@ Once you have had a go at writing your paragraph, **share it with a partner**.
 Read each other's reflective paragraphs and chat about how easy t was to label the success/failure, evidence, and reaction.
 
 # Identifying Experience Gaps
+Have another look at your [list of experiences so far](). We've seen some of the diversity of experiences which can evidence skills and values.
+Identify what you think are any **obvious gaps** and think about **how and where you might fill them**. Talk with a partner or in your group about this.
+
+Here are some guiding questions to help:
+1. Where can teaching take place?
+2. Who can you teach to?
+3. How can that be organised or accessed?
+
+We're now going to talk a little bit across the class on **novel ideas and places to gain experience**
+
+(Notes from that discussion will be made available [here]() after the workshop)
 
 # Education Literature
 
