@@ -2,7 +2,7 @@
 In this section, we're going to start thinking about **who you are as a teacher** based on the **experiences you have had so far**. We'll start by distinguishing **Skills** and **Values**.
 
 ## Teaching Statement Analysis
-Have a look at the provided [teaching statement]() used to apply for a lectureship in a US university.
+Have a look at the provided [teaching statement](https://github.com/BES-TL-SIG/EAB2017/raw/master/American%20Teaching%20Statement.pdf) used to apply for a lectureship in a US university.
 
 Read through it and identify where it demonstrates **skills** and where it states **values**.
 
@@ -27,7 +27,7 @@ The ones gathered in the workshop will be made available [here]().
 ## Reflective Excerpt Analysis
 I've provided eight reflective writing excerpts from two real applications which were used for UK Higher Education Authority Accreditation by two University of Exeter ecologists.
 
-Excerpt [1]() [2]() [3]() [4]() [5]() [6]() [7]() [8]()
+Excerpt [1](https://github.com/BES-TL-SIG/EAB2017/raw/master/Application%201%20Reflection%201.pdf) [2](https://github.com/BES-TL-SIG/EAB2017/raw/master/Application%201%20Reflection%202.pdf) [3](https://github.com/BES-TL-SIG/EAB2017/raw/master/Application%201%20Reflection%203.pdf) [4](https://github.com/BES-TL-SIG/EAB2017/raw/master/Application%201%20Reflection%204.pdf) [5](https://github.com/BES-TL-SIG/EAB2017/raw/master/Application%202%20Reflection%201.pdf) [6](https://github.com/BES-TL-SIG/EAB2017/raw/master/Application%202%20Reflection%202.pdf) [7](https://github.com/BES-TL-SIG/EAB2017/raw/master/Application%202%20Reflection%203.pdf) [8](https://github.com/BES-TL-SIG/EAB2017/raw/master/Application%202%20Reflection%204.pdf)
 
 Choose one of them to read through (in your group, try and choose a different one for each person).
 Identify and label **Successes**, **Failures**, **Evidence**, and **Reaction**.
@@ -57,14 +57,14 @@ We're now going to talk a little bit across the class on **novel ideas and place
 # Education Literature
 You may have noticed in the [reflective writing excerpts]() that there is pedagogical research and literature which we should refer to when designing teaching and reflecting on how to improve.
 
-We're all researchers to reading literature shouldn't be too new - here you should choose one a few ([1]() [2]() [3]() ) pedagogy papers to look over as a group.
+We're all researchers to reading literature shouldn't be too new - here you should choose one a few ([1](https://github.com/BES-TL-SIG/EAB2017/raw/master/Improving%20Student%20Learning%20Through%20an%20Interdisciplinary%20Case%20Study-%20Exploring%20Eutrophication%20in%20Lake%20Erie%202017.pdf) [2](https://github.com/BES-TL-SIG/EAB2017/raw/master/Student%20teaching-%20views%20of%20student%20near-peer%20teachers%20and%20learners%202007.pdf) [3](https://github.com/BES-TL-SIG/EAB2017/raw/master/The%20future%20of%20knowledge%20and%20skills%20in%20science%20and%20technology%20higher%20education%202015.pdf) ) pedagogy papers to look over as a group.
 Like any other paper, pull out the main points of the results and discussion to chat about.
 
 Once you think you understand the main points of the paper, look over your teaching experience so far.
 **Are there any activities you have done (or plan on doing) which could be informed by this paper? If so, how?**
 
 ## Recommended reading list
-I've provided [here]() some example pieces of education literature that I personally have found helpful as an ECR ecologist when teaching - just to get you started! 
+I've provided [here](https://github.com/BES-TL-SIG/EAB2017/raw/master/Example%20Literature%20List.pdf) some example pieces of education literature that I personally have found helpful as an ECR ecologist when teaching - just to get you started! 
 
 # Wider Context and Regional Initiatives
 It is important to recognise how teaching is shaping our employment landscape, and how regional political initiatives have a role in that. In the workshop we very briefly highlighted two of those:
