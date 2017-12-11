@@ -1,5 +1,5 @@
 # Skills and Values
-In this section, we're going to start thinking about **who you are as a teacher** based on the **experiences you have had so far**. We'll start by distinguishing **Skills** and **Values**.
+In this section, we're going to start thinking about the experiences you have had so far. We'll start by distinguishing **Skills** and **Values**.
 
 ## Teaching Statement Analysis
 Have a look at the provided [teaching statement](https://github.com/BES-TL-SIG/EAB2017/raw/master/American%20Teaching%20Statement.pdf) used to apply for a lectureship in a US university.
