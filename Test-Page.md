@@ -77,9 +77,7 @@ opportunities for engagement, as well as standards and
 indicators to advance this field. From project design to
 
 
-2nd round
-(#subhead2)
-
+#2nd round
 
 n Accessible Introduction to Integrated
 Population Models for Ecological and
