@@ -12,5 +12,5 @@
     * [Wider Context and Regional Initiatives](https://github.com/BES-TL-SIG/EAB2017/wiki/Workshop-Activities#wider-context-and-regional-initiatives)
     * [Question Panel](https://github.com/BES-TL-SIG/EAB2017/wiki/Workshop-Activities#question-panel)
 * [Workshop Extension](https://github.com/BES-TL-SIG/EAB2017/wiki/Workshop-Extension)
-    *[Extension 1](https://github.com/BES-TL-SIG/EAB2017/wiki/Workshop-Extension#extension-one)
-    *[Extension 2](https://github.com/BES-TL-SIG/EAB2017/wiki/Workshop-Extension#extension-two)
+    * [Extension 1](https://github.com/BES-TL-SIG/EAB2017/wiki/Workshop-Extension#extension-one)
+    * [Extension 2](https://github.com/BES-TL-SIG/EAB2017/wiki/Workshop-Extension#extension-two)
