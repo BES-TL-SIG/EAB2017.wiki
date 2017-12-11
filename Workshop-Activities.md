@@ -2,8 +2,24 @@
 In this section, we're going to start thinking about **who you are as a teacher** based on the **experiences you have had so far**. We'll start by distinguishing **Skills** and **Values**.
 
 ## Teaching Statement Analysis
+Have a look at the provided [teaching statement]() used to apply for a lectureship in a US university.
+
+Read through it and identify where it demonstrates **skills** and where it states **values**.
+
+Once your group has finished, share them amongst yourselves to see if you all found the same skills and values, and if you interpreted them differently.
 
 ## Understanding Your Experience So Far
+
+Write down the skills headings **Delivery**, **Design**, **Mentorship**, **Supervision**; and the values headings **Inclusivity**, **Access**, **Personal Development**
+
+Have a look at the [example activities]() listed under these headings given in the workshop _(these will be available after the workshop)_ for some guidance on how different activities might fit into some of these categories.
+
+Go through each category and try and list activities you have done which demonstrate that skill type or value.
+
+Once you have your list, pull out each **unique teaching activity**. Define its **Scope**, **Context**, and **Audience**. Another example of this from the workshop will be made available [here]().
+
+We're going to take a few examples from the class to try and get a sense of how many activities can be used to evidence these skills and values.
+The ones gathered in the workshop will be made available [here]().
 
 # Reflective Writing
 **Reflection** on your experiences is a crucial part of developing your teaching techniques and your persona as an educator. This critical process is usually evidenced through **reflective writing**
