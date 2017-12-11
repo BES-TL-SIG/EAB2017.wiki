@@ -16,9 +16,9 @@ You can always use this list now as a starting point to discuss gaining some of 
 Provided here are the two **complete** applications that excerpts were taken from for the [reflective reading analysis]().
 Both were successful in gaining the applicants Associate Fellowship with the [Higher Education Academy](https://www.heacademy.ac.uk/) via University of Exeter's professional development programme.
 
-[Application 1]() & [Application 2]().
+[Application 1](https://github.com/BES-TL-SIG/EAB2017/raw/master/Application%201.pdf) & [Application 2](https://github.com/BES-TL-SIG/EAB2017/raw/master/Application%202.pdf).
 
-The feedback for Application 1 [here]() and Application 2 [here]() may also be useful.
+The feedback for Application 1 [here](https://github.com/BES-TL-SIG/EAB2017/raw/master/Application%201%20Feedback.pdf) and Application 2 [here](https://github.com/BES-TL-SIG/EAB2017/raw/master/Application%202%20Feedback.pdf) may also be useful.
 
 These applications include examples of:
 * Evidencing different skills and values
