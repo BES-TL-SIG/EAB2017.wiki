@@ -74,4 +74,4 @@ The slides from that presentation are available [here](https://github.com/BES-TL
 # Question Panel
 We finished the workshop with a quick panel to answer questions.
 
-Notes on those question and answers will made available after the workshop [here]().
+If you have any questions about the topics in this workshop, feel free to email Lewis (l.bartlett <at> exeter.ac.uk).
