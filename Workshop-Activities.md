@@ -12,14 +12,12 @@ Once your group has finished, share them amongst yourselves to see if you all fo
 
 Write down the skills headings **Delivery**, **Design**, **Mentorship**, **Supervision**; and the values headings **Inclusivity**, **Access**, **Personal Development**
 
-Have a look at the [example activities]() listed under these headings given in the workshop _(these will be available after the workshop)_ for some guidance on how different activities might fit into some of these categories.
+Have a look at the [example activities](https://github.com/BES-TL-SIG/EAB2017/blob/master/Activity%20Breakdown%201.pdf) listed under these headings given in the workshop _(these will be available after the workshop)_ for some guidance on how different activities might fit into some of these categories.
 
 Go through each category and try and list activities you have done which demonstrate that skill type or value.
 
-Once you have your list, pull out each **unique teaching activity**. Define its **Scope**, **Context**, and **Audience**. Another example of this from the workshop will be made available [here]().
+Once you have your list, pull out each **unique teaching activity**. Define its **Scope**, **Context**, and **Audience**. Another example of this from the workshop will be made available [here](https://github.com/BES-TL-SIG/EAB2017/blob/master/Activity%20Breakdown%203.pdf).
 
-We're going to take a few examples from the class to try and get a sense of how many activities can be used to evidence these skills and values.
-The ones gathered in the workshop will be made available [here]().
 
 # Reflective Writing
 **Reflection** on your experiences is a crucial part of developing your teaching techniques and your persona as an educator. This critical process is usually evidenced through **reflective writing**
